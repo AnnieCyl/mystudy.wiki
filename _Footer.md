@@ -1,3 +1,2 @@
-Good good study
-Day day up
+Good good study, day day up
 --Annie 
