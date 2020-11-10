@@ -1,0 +1,1 @@
+ This library **encapsulates** the functions that commonly used in Android development.
