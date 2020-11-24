@@ -1,0 +1,1 @@
+[USB基础知识概论](http://www.crifan.com/files/doc/docbook/usb_basic/release/html/usb_basic.html)
