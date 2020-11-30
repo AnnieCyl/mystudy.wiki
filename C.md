@@ -1,4 +1,5 @@
 # C 语言学习笔记
 
 生产者和消费者模型中互斥锁和条件变量的使用流程图：
-![未命名文件](https://user-images.githubusercontent.com/2242335/100566862-13331c80-3302-11eb-9540-bd04a2055c3f.png)
+
+https://yiwenshao.github.io/2016/11/05/%E6%9D%A1%E4%BB%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E9%94%81/
