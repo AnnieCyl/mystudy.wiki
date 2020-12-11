@@ -1,54 +1,13 @@
 # 设计模式
-来源：https://www.liaoxuefeng.com/wiki/1252599548343744/1281319170474017
+
 ## 创建型模式
 ### 1. 工厂方法（Factory Method）
 
-工厂方法的目的是使得创建对象和使用对象是分离的，并且客户端总是引用抽象工厂和抽象产品。
+简单工厂方法：一个工厂类根据条件创建不同的产品实例对象返回。当有新产品类时，需要修改工厂类中生成实例对象的方法，将这个新产品的判断添加进去来创建新产品的实例对象返回。所以简单工厂方法不符合`开放-封闭原则`。
 
-1. 定义工厂接口
-```
-public interface NumberFactory {
-    Number parse(String s);
-}
-```
-2. 编写实现工厂的实现类
-```
-public class NumberFactoryImpl implements NumberFactory {
-    public Number parse(String s) {
-        return new BigDecimal(s);
-    }
-}
-```
-3. 在工厂接口中定义一个静态方法来返回真正的子类
-```
-public interface NumberFactory {
-    // 创建方法:
-    Number parse(String s);
+工厂方法：一个抽象工厂类，有不同的具体工厂类继承实现。每个具体工厂类创建返回不同的具体产品对象。当有新产品需要添加的时候，只要添加对应的工厂类和新产品类即可，不用去修改已有的工厂类和产品类。所以工厂方法模式符合`开放-封闭原则`。
 
-    // 获取工厂实例:
-    static NumberFactory getFactory() {
-        return impl;
-    }
-
-    static NumberFactory impl = new NumberFactoryImpl();
-}
-```
-4. 在客户端中，只需要跟工厂接口进行交互
-```
-NumberFactory factory = NumberFactory.getFactory();
-Number result = factory.parse("123.456");
-```
-
-静态工厂方法（Static Factory Method）：没有抽象工厂，而是通过静态方法直接创建实例对象。如：
-```
-public class NumberFactory {
-    public static Number parse(String s) {
-        return new BigDecimal(s);
-    }
-}
-```
-* 工厂方法可以隐藏创建产品的细节，且不一定每次都会真正创建产品，完全可以返回缓存的产品，从而提升速度并减少内存消耗。
-* 总是引用接口而非实现类，能允许变换子类而不影响调用方，即尽可能面向抽象编程。
+https://www.hollischuang.com/archives/3709
 
 ### 2. 抽象工厂
 ### 3. 生成器
