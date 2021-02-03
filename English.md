@@ -8,4 +8,4 @@
 ## 例句
 
 - ... 也不例外：Every technology has its own benefits and limitations, and BLE **_is no exception_**. 
-- Bluetooth Low Energy was originally intended to transfer **_small chunks_** of data **_back and forth_** between devices. 
+- Bluetooth Low Energy was originally intended to transfer **_small chunks_** of data **_back and forth between_** devices. 
