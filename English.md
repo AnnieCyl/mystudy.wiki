@@ -2,8 +2,8 @@
 
 ## 词汇
 
-Terminology：术语
-Throughput：吞吐量
+- Terminology：术语
+- Throughput：吞吐量
 
 ## 例句
 
